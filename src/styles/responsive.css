@@ -1,0 +1,61 @@
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 16px;
+  }
+
+  .navbar-brand span {
+    display: none;
+  }
+
+  .btn-nav-outline {
+    display: none;
+  }
+
+  .hero {
+    padding: 100px 16px 60px;
+  }
+
+  .steps-section,
+  .senior-section {
+    padding: 60px 16px;
+  }
+
+  .area-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modal {
+    margin: 12px;
+    border-radius: var(--radius-lg);
+  }
+
+  .steps-grid {
+    gap: 20px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .stats-band {
+    padding: 40px 16px;
+  }
+
+  .chat-window {
+    max-height: 95vh;
+    border-radius: var(--radius-lg);
+  }
+}
+
+@media (max-width: 480px) {
+  .btn-hero {
+    font-size: 1rem;
+    padding: 14px 32px;
+  }
+
+  .profile-actions {
+    padding: 0 4px;
+  }
+}

@@ -1,0 +1,39 @@
+/* ===== Stats Band ===== */
+.stats-band {
+  padding: 56px 24px;
+  background: var(--white);
+  border-top: 1px solid var(--gray-200);
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 32px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.stat-item {
+  padding: 16px;
+}
+
+.stat-value {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 900;
+  color: var(--blue-primary);
+  line-height: 1;
+  transition: transform var(--transition);
+}
+
+.stat-item:hover .stat-value {
+  transform: scale(1.08);
+}
+
+.stat-label {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--gray-600);
+  margin-top: 8px;
+}

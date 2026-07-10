@@ -1,0 +1,92 @@
+/* ===== Senior CTA Section ===== */
+.senior-section {
+  padding: 80px 24px;
+  background: linear-gradient(160deg, var(--blue-primary) 0%, var(--blue-dark) 100%);
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.senior-section::before {
+  content: '';
+  position: absolute;
+  top: -80px;
+  right: -80px;
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 50%;
+  animation: float 12s ease-in-out infinite;
+}
+
+.senior-section::after {
+  content: '';
+  position: absolute;
+  bottom: -60px;
+  left: -60px;
+  width: 250px;
+  height: 250px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 50%;
+  animation: float 14s ease-in-out infinite reverse;
+}
+
+.senior-content {
+  position: relative;
+  z-index: 1;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.senior-section .section-label {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.senior-section .section-title {
+  color: white;
+}
+
+.senior-quote {
+  font-size: 1.35rem;
+  font-style: italic;
+  font-weight: 500;
+  margin: 8px 0 24px;
+  opacity: 0.9;
+  border-left: 3px solid rgba(255, 255, 255, 0.4);
+  padding-left: 20px;
+  text-align: left;
+}
+
+.senior-desc {
+  font-size: 1rem;
+  opacity: 0.85;
+  line-height: 1.7;
+  margin-bottom: 36px;
+}
+
+.btn-senior {
+  background: white;
+  color: var(--blue-primary);
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding: 14px 36px;
+  border-radius: 50px;
+  transition: all var(--transition);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-senior:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+.btn-senior svg {
+  transition: transform var(--transition);
+}
+
+.btn-senior:hover svg {
+  transform: translateX(4px);
+}
